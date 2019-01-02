@@ -7,10 +7,14 @@ tplib consists of several components, you can include all of them or just some o
 
 ```c++
 #define TPIMPORT_BITMAP
-#include "TriplePlus/tplib.h"
+#include "tplib/tplib.h"
 ```
 
-All variables, functions and classes of tplib are in the namespace tplib.
+All variables, functions and classes of tplib are in the namespace tplib. Putting following code to use them directly (not recommended).
+
+```c++
+using namespace tplib;
+```
 
 ### Components of tplib
 * default
