@@ -35,3 +35,10 @@ double PI
 * Sgn(x) : sign of x
 * Sqr(x) : square of x
 * Rand() : a random double in [0, 1)
+
+### Class
+* Pair
+* Bit
+* Complex
+* Usecnt
+* Block
