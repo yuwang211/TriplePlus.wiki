@@ -17,7 +17,7 @@ using namespace tplib;
 ```
 
 ### Components of tplib
-* default
+* [default](https://github.com/yuwang211/TriplePlus/wiki/default)
 * data structure
     + map
     + deque
