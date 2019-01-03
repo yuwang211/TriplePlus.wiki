@@ -11,6 +11,8 @@ This part are in tplib by default.
 * string
 * algorithm
 
+### [Debug tools](https://github.com/yuwang211/TriplePlus/wiki/default:debug)
+
 ### Constant
 double PI
 
