@@ -41,6 +41,6 @@ double PI
 ### Class
 * [Pair](https://github.com/yuwang211/TriplePlus/wiki/default:pair)
 * [Bit](https://github.com/yuwang211/TriplePlus/wiki/default:bit)
-* Complex
-* Usecnt
-* Block
+* [Complex](https://github.com/yuwang211/TriplePlus/wiki/default:complex)
+* [Usecnt](https://github.com/yuwang211/TriplePlus/wiki/default:usecnt)
+* [Block](https://github.com/yuwang211/TriplePlus/wiki/default:block)
