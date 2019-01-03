@@ -39,7 +39,7 @@ double PI
 * Rand() : a random double in [0, 1)
 
 ### Class
-* Pair
+* [Pair](https://github.com/yuwang211/TriplePlus/wiki/default:pair)
 * Bit
 * Complex
 * Usecnt
