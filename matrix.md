@@ -125,3 +125,7 @@ return the standard deviation of all elements
 **Matrix prefixsum()**
 
 return the prefix sum of the current matrix
+
+**double norm(double p)**
+
+return p-norm of the current matrix
