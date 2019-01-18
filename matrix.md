@@ -91,4 +91,37 @@ return the transpose
 check if the current matrix is invertible, if yes, m is the inverse
 
 **Matrix Inverse()**
-return the inverse of current matrix (make sure it is inbertible)
+
+return the inverse of current matrix (make sure it is invertible)
+
+**Matrix submatrix(int x0, int y0, int x1, int y1)**
+
+return the submatrix [x0, x1] * [y0, y1] of the current matrix
+
+**double max()**
+
+return the maximum element
+
+**double min()**
+
+return the minimum element
+
+**double sum()**
+
+return the sum of all elements
+
+**double mean()**
+
+return the average of all elements
+
+**double var()**
+
+return the variance of all elements
+
+**double std()**
+
+return the standard deviation of all elements
+
+**Matrix prefixsum()**
+
+return the prefix sum of the current matrix
