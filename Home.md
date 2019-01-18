@@ -22,7 +22,7 @@ using namespace tplib;
     + map
     + deque
 * math
-    + matrix
+    + [matrix](https://github.com/yuwang211/TriplePlus/wiki/matrix)
     + signal
 * file
     + bitmap
