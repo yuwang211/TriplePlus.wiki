@@ -1,1 +1,94 @@
-(to be written)
+### Define
+
+**Matrix()**
+
+build an empty matrix
+
+**Matrix(int r, int c)**
+
+build a r*c matrix
+
+**Matrix(const Matrix &m)**
+
+build a copy of m
+
+**Matrix(int n, double \*d, int direction)**
+
+build a matrix base on array d:
+* direction=Matrix::VERTICAL build a 1*n matrix
+* direction=Matrix::HORIZON build a n*1 matrix
+* direction=Matrix::DIAGONAL build a n*n matrix
+
+**Matrix::Make(int r, int c, ...)**
+
+return a r*c matrix by the elements ...
+
+**Matrix::Zero(int r, int c)**
+
+return a r*c zero matrix
+
+**Matrix::Identity(int n)**
+
+return a n*n identity matrix
+
+**Matrix::Random(int r, int c)**
+
+return a r*c matrix with random elements in [0,1)
+
+### Member
+
+**int row, col**
+
+number of row and column. do not change them directly.
+
+### Operator
+
+**Matrix + Matrix**
+
+**Matrix - Matrix**
+
+**Matrix \* Matrix**
+
+**double \* Matrix**
+
+**Matrix \* double**
+
+basic operation
+
+**Matrix | Matrix**
+
+**Matrix & Matrix**
+
+merge two matrix, left and right, up and down respectively
+
+### Member function
+
+**int gauss(Matrix &m, int mode)**
+
+apply Gauss elimination on the current matrix, do the same column operation on m, and return the rank.
+* mode = Matrix::GAUSS_UPPER only apply Gauss elimination until current matrix is an upper matrix
+* mode = Matrix::GAUSS_DIAGONAL only apply Gauss elimination until current matrix is a diagonal matrix
+* mode = Matrix:: GAUSS_UNIT apply Gauss elimination until current matrix is an unit matrix
+
+**int rank()**
+
+return the rank
+
+**double det()**
+
+return the det
+
+**double trace()**
+
+return the trace
+
+**Matrix transpose()**
+
+return the transpose
+
+**bool invertible(Matrix &m)**
+
+check if the current matrix is invertible, if yes, m is the inverse
+
+**Matrix Inverse()**
+return the inverse of current matrix (make sure it is inbertible)
