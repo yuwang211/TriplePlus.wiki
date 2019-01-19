@@ -144,4 +144,8 @@ return the nearest eigenvalue and corresponding eigenvector from miu, using [inv
 
 **void evd(double &lambda, Matrix &v)**
 
-return all eigenvalues and eigenvectors, using [Jacobi eigenvalue algorithm](https://en.wikipedia.org/wiki/Jacobi_eigenvalue_algorithm). After the decomposition, the current matrix equals v * Matrix::Diag(lambda) * v.transpose().
+eigenvalue decomposition, using [Jacobi eigenvalue algorithm](https://en.wikipedia.org/wiki/Jacobi_eigenvalue_algorithm). After the decomposition, the current matrix equals v * Matrix::Diag(lambda) * v.transpose().
+
+**void svd(Matrix &u, Matrix &sigma, Matrix &v)**
+
+singular value decomposition. After the decomposition, the current matrix equals u * sigma * v.transpose()
