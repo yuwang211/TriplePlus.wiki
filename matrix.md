@@ -35,6 +35,10 @@ return a n*n identity matrix
 
 return a r*c matrix with random elements in [0,1)
 
+**Matrix::Diag(const Matrix &m)**
+
+return a diagonal matrix, with vector m (one of the size of the row or column of m must be 1)
+
 ### Member
 
 **int row, col**
@@ -138,6 +142,6 @@ return the greatest eigenvalue and corresponding eigenvector, using [power itera
 
 return the nearest eigenvalue and corresponding eigenvector from miu, using [inverse iteration](https://en.wikipedia.org/wiki/Inverse_iteration)
 
-**void eigen(double &lambda, Matrix &v)**
+**void evd(double &lambda, Matrix &v)**
 
-return all eigenvalues and eigenvectors, using [Jacobi eigenvalue algorithm](https://en.wikipedia.org/wiki/Jacobi_eigenvalue_algorithm)
+return all eigenvalues and eigenvectors, using [Jacobi eigenvalue algorithm](https://en.wikipedia.org/wiki/Jacobi_eigenvalue_algorithm). After the decomposition, the current matrix equals v * Matrix::Diag(lambda) * v.transpose().
