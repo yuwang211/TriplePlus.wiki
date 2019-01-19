@@ -134,6 +134,10 @@ return the prefix sum of the current matrix
 
 return p-norm of the current matrix
 
+**bool symmetric()**
+
+check if the current matrix is symmetric
+
 **void eigen_greatest(double &lambda, Matrix &v)**
 
 return the greatest eigenvalue and corresponding eigenvector, using [power iteration](https://en.wikipedia.org/wiki/Power_iteration)
