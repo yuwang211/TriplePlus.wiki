@@ -19,9 +19,9 @@ build a matrix base on array d:
 * direction=Matrix::HORIZON build a n*1 matrix
 * direction=Matrix::DIAGONAL build a n*n matrix
 
-**Matrix::Make(int r, int c, ...)**
+**Matrix::Make(int r, int c, initializer_list<double> il)**
 
-return a r*c matrix by the elements ...
+return a r*c matrix by the elements il
 
 **Matrix::Zero(int r, int c)**
 
@@ -129,3 +129,11 @@ return the prefix sum of the current matrix
 **double norm(double p)**
 
 return p-norm of the current matrix
+
+**void eigen_greatest(double &lambda, Matrix &v)**
+
+return the greatest eigenvalue and corresponding eigenvector, using [power iteration](https://en.wikipedia.org/wiki/Power_iteration)
+
+**void eigen_nearest(double miu, double &lambda, Matrix &v)**
+
+return the nearest eigenvalue and corresponding eigenvector from miu, using [inverse iteration](https://en.wikipedia.org/wiki/Inverse_iteration)
