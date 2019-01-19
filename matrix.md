@@ -137,3 +137,7 @@ return the greatest eigenvalue and corresponding eigenvector, using [power itera
 **void eigen_nearest(double miu, double &lambda, Matrix &v)**
 
 return the nearest eigenvalue and corresponding eigenvector from miu, using [inverse iteration](https://en.wikipedia.org/wiki/Inverse_iteration)
+
+**void eigen(double &lambda, Matrix &v)**
+
+return all eigenvalues and eigenvectors, using [Jacobi eigenvalue algorithm](https://en.wikipedia.org/wiki/Jacobi_eigenvalue_algorithm)
